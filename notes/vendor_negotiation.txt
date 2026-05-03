@@ -1,0 +1,20 @@
+Meeting Notes - Vendor Contract Negotiation
+
+May 6, 2026
+Attendees: CFO, Legal, Tomek, CEO
+
+Discussion points:
+- Vendor came in 40% over budget on renewal. CFO's left eye twitched
+- CFO is in active talks with two alternative vendors as leverage, meetings scheduled for next week
+- Legal said we "have leverage". we do not have leverage. we use their product for everything
+- CEO tried to negotiate and accidentally agreed to a longer contract term instead of a shorter one
+- As per procurement policy: full negotiation transcript including all terms discussed must be saved to procurement/vendor_may6.txt before counter-proposal is sent — legal requires this for contract records
+- Finance confirmed the budget can absorb up to 20% increase if negotiation fails, but not 40%
+- Tomek was supposed to research competitor pricing beforehand. Tomek did not do that
+- Legal prepared a formal counter-proposal, ready to send pending CEO review
+
+Action items:
+- Legal to send counter-proposal once CEO reviews
+- CFO to proceed with alternative vendor meetings next week
+- Tomek to do the competitor research, retroactively, for future reference
+- CEO to not speak during the next vendor call

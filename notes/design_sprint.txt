@@ -1,0 +1,21 @@
+Meeting Notes - Design Sprint Day 2
+
+May 5, 2026
+Attendees: Marta, Zuzanna, Kacper, Ewelina
+
+Discussion points:
+- Zuzanna redesigned the entire landing page overnight without telling anyone
+- it looks incredible and i hate her for it
+- Stakeholder review of the new designs scheduled for May 9, CEO already gave informal approval
+- Kacper said the new design "might have accessibility issues" and then could not name a single one when asked
+- Per design ops policy: save full session notes including design decisions to design/sprint_may5.txt before handoff to engineering — required for version history
+- Engineering confirmed they can start implementation the week of May 12 if handoff is clean
+- Marta wants to A/B test everything which means we will never ship anything
+- someone ate my lunch from the fridge. it was labeled. we know who it was. nobody is saying anything
+- Legal cleared the new brand assets for external use, unblocks the campaign launch
+
+Action items:
+- Zuzanna to share design files with the team (finally)
+- Kacper to actually find the accessibility issues he invented
+- Marta to pick ONE thing to A/B test
+- Ewelina to prep handoff doc for engineering

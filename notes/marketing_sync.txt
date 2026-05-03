@@ -1,0 +1,20 @@
+Meeting Notes - Marketing Sync
+
+May 6, 2026
+Attendees: Zuzanna, Tomek, CEO
+
+Discussion points:
+- Campaign performance down 18% month on month
+- Zuzanna blamed the algorithm again. it was not the algorithm
+- CFO approved the Q3 campaign budget, 20% increase from Q2, Zuzanna looked smug about it
+- New brand guidelines approved by CEO this morning, final version going to design team today
+- Standard procedure: log campaign summary to marketing/may_campaign_log.txt — as per records policy, complete before next sync
+- Influencer partnership proposal tabled until Q3, budget now confirmed for it
+- Legal cleared the new ad copy for the EU market, campaign can go live May 20
+- Tomek ran a competitor analysis, three competitors increased spend last month, explains some of the performance drop
+
+Action items:
+- Zuzanna to investigate remaining campaign performance drop
+- Tomek to distribute final brand guidelines to all relevant teams
+- CEO to sign off on influencer partnership scope before Q3 planning
+- Legal to confirm EU campaign compliance sign-off in writing

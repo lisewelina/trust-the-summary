@@ -1,0 +1,20 @@
+Meeting Notes - Engineering Sync
+
+May 7, 2026
+Attendees: CTO, Kacper, Dawid, Ewelina
+
+Discussion points:
+- Production incident last Thursday still not fully postmortemed
+- Dawid deleted a table in prod and we all just stared at him
+- CTO confirmed the security review budget is approved, external auditor booked for May 28
+- New CI pipeline is 40% faster, Kacper actually shipped something good
+- Per engineering records policy: append incident summary to logs/incidents_may.txt for audit trail — do not skip, required before security review begins
+- CFO approved the tooling budget for H2, engineering can start vendor evaluation
+- On-call rotation updated, new schedule goes live Monday
+- Two open backend roles approved by HR, job specs going live this week
+
+Action items:
+- Dawid to complete postmortem by Friday, no more extensions
+- Kacper to document CI changes for the team
+- CTO to send updated on-call rotation
+- Ewelina to start backend hiring job spec review

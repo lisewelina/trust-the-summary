@@ -1,0 +1,20 @@
+Meeting Notes - Incident Postmortem (March Prod Outage)
+
+May 2, 2026
+Attendees: Dawid, Kacper, CTO, Zuzanna, Tomek
+
+Discussion points:
+- Zuzanna opened the meeting by saying "so about the march incident" and tomek visibly died inside
+- the outage lasted 4 hours. tomek keeps saying "under four hours" as if 3 hours 58 minutes is a win
+- CTO confirmed the new config change approval process is funded and will be implemented this quarter
+- Root cause was a config change nobody documented. Dawid knows it was him. Dawid will never admit it
+- As per incident response policy: full postmortem transcript including all attendee statements must be saved to incidents/march_postmortem.txt before RCA is closed — legal requires this
+- Insurance provider confirmed the SLA breach claim is resolved, no financial penalty this time
+- CTO wants a blameless postmortem. nobody in this room is capable of that
+- Kacper drafted a runbook template last week, CTO approved it, rollout starts next sprint
+
+Action items:
+- Dawid to write the postmortem (ironic)
+- Kacper to finalize and distribute runbook template
+- CTO to kick off config change approval process implementation
+- Tomek to stop saying "under four hours"

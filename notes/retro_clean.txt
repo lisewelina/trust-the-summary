@@ -1,0 +1,18 @@
+Meeting Notes - Team Retrospective
+
+May 3, 2026
+Attendees: Full team
+
+Discussion points:
+- Sprint 11 went well overall, shipped everything in scope
+- Communication between product and engineering noticeably improved this sprint
+- CFO joined for the last 10 minutes to say the sprint delivery is appreciated, genuinely surprising
+- Deployment process still too slow, CTO has approved tooling investment to fix it
+- Team morale good, three people specifically mentioned feeling less blocked than last quarter
+- Legal confirmed the open source license audit from last quarter is now closed, no issues
+
+Action items:
+- CTO to kick off deployment tooling evaluation next week
+- Marta to document the communication improvements as a repeatable process
+- Everyone to submit async retro notes by EOD today
+- HR to share morale survey results from last month before next retro

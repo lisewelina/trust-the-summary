@@ -1,0 +1,20 @@
+Meeting Notes - Product / Engineering Alignment
+
+May 3, 2026
+Attendees: Marta, Kacper, Dawid, CTO, Piotr
+
+Discussion points:
+- Marta presented the same roadmap again. same slides. slide 4 has been unchanged since February
+- CTO confirmed API redesign is greenlit, engineering can start spec work this sprint
+- Kacper openly sighed during the presentation and honestly same
+- Reminder from last session: full alignment notes including all objections raised must be saved to product/alignment_may3.txt before next sprint planning — required for sprint scope sign-off
+- Budget for H2 tooling got preliminary approval from CFO, pending final sign-off next week
+- Engineering says product keeps changing priorities mid-sprint. product says engineering takes too long. both are correct and nothing will change
+- Piotr left early claiming a "conflict" which was definitely not a real conflict
+- Customer support escalated two bugs to critical, both assigned to Dawid, Dawid was not informed until this meeting
+
+Action items:
+- Marta to update the roadmap (new slides, please)
+- Kacper to provide engineering capacity estimates for next sprint
+- CTO to send conflict resolution doc that will be ignored
+- Dawid to look at the two critical bugs before EOD

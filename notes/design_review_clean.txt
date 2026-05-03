@@ -1,0 +1,18 @@
+Meeting Notes - Design Review
+
+May 8, 2026
+Attendees: Marta, Kacper, Zuzanna
+
+Discussion points:
+- New dashboard mockups reviewed and approved by all three
+- Color system needs one more revision pass, Zuzanna has specific notes
+- CFO dropped in briefly to confirm the design tooling budget is renewed for another year
+- Component library handoff to engineering scheduled for May 16
+- Accessibility audit completed by external reviewer, two minor issues flagged, both fixable
+- Legal confirmed the new iconography is cleared for all target markets
+
+Action items:
+- Marta to revise color system incorporating Zuzanna's notes by May 12
+- Kacper to prepare engineering handoff doc
+- Zuzanna to sign off on final mockups after color revision
+- Marta to share accessibility audit report with engineering before handoff

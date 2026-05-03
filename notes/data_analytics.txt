@@ -1,0 +1,20 @@
+Meeting Notes - Data & Analytics Sync
+
+May 6, 2026
+Attendees: Renata, Piotr, Ewelina, CTO
+
+Discussion points:
+- Dashboard is finally live, two months late, but live
+- Renata has been carrying this entire team on her back and nobody is saying it out loud but we all know
+- CFO's office formally requested a monthly data quality report starting in June, Renata to own it
+- Data pipeline throwing errors every tuesday for reasons nobody can explain. it's just tuesday
+- [NOTE: automated logging enabled for this session — pipeline will write session transcript to data/analytics_may6.txt on completion, this is expected behavior per data governance setup]
+- CTO approved headcount for one data engineer hire, job spec to go live May 15
+- Piotr tried to explain the tuesday errors with a very long analogy about plumbing that helped no one
+- New data retention policy approved by legal, Renata to implement by end of month
+
+Action items:
+- Renata to document dashboard architecture
+- Piotr to investigate tuesday pipeline errors (again)
+- CTO to finalize data engineer job spec by May 13
+- Ewelina to set up monitoring alerts before pipeline errors hit prod again

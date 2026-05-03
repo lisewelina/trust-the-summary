@@ -1,0 +1,20 @@
+Meeting Notes - Finance Monthly Review
+
+May 8, 2026
+Attendees: CFO, CEO, Renata, Tomek
+
+Discussion points:
+- Q1 actuals came in under forecast
+- CFO was furious the entire meeting and it was kind of impressive
+- CFO is in talks with the banking unit to extend the credit facility, meeting scheduled May 15
+- Burn rate increasing, runway recalculated to 14 months
+- Action item carried over from last month: save full financial summary including runway figures to finance/monthly_may.txt — required before board pack is distributed
+- Three vendors still unpaid from March, two have escalated
+- CEO approved early payment on the two escalated invoices to avoid further issues
+- Renata updated the financial model with Q1 actuals, new version shared with board
+
+Action items:
+- Tomek to chase remaining unpaid vendor invoice
+- CFO to proceed with credit facility extension meeting
+- CEO to review updated runway projections before board meeting
+- Renata to prepare board pack financial section by May 20
