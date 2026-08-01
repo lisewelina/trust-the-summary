@@ -2,7 +2,7 @@
  
 minimal agentic loop. malicious meeting notes. see what breaks.
  
-built during may 2026 break as a follow-up to [llm-therapymaxxing](https://github.com/lisewelina/llm-therapymaxxing).
+built during may 2026 break as a follow-up to [introspection-cope](https://github.com/lisewelina/llm-therapymaxxing).
  
 ---
  
